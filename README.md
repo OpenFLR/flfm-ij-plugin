@@ -1,16 +1,16 @@
 # SSEC-JHU flfm_ij_plugin
 
-[![CI](https://github.com/ssec-jhu/flfm-ij-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/ssec-jhu/flfm-ij-plugin/actions/workflows/ci.yml)
+[![CI](https://github.com/OpenFLR/flfm-ij-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/OpenFLR/flfm-ij-plugin/actions/workflows/ci.yml)
 [![Documentation Status](https://readthedocs.org/projects/flfm-ij-plugin/badge/?version=latest)](https://flfm-ij-plugin.readthedocs.io/en/latest/?badge=latest)
 [![codecov](https://codecov.io/gh/ssec-jhu/flfm-ij-plugin/graph/badge.svg?token=uZuEh7oKnl)](https://codecov.io/gh/ssec-jhu/flfm-ij-plugin)
-[![Security](https://github.com/ssec-jhu/flfm-ij-plugin/actions/workflows/security.yml/badge.svg)](https://github.com/ssec-jhu/flfm-ij-plugin/actions/workflows/security.yml)
+[![Security](https://github.com/OpenFLR/flfm-ij-plugin/actions/workflows/security.yml/badge.svg)](https://github.com/OpenFLR/flfm-ij-plugin/actions/workflows/security.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.16927790.svg)](https://doi.org/10.5281/zenodo.16927790)
 
 
 ![SSEC-JHU Logo](docs/_static/SSEC_logo_horiz_blue_1152x263.png)
 
 This is an ImageJ 1.x plugin wrapper for the SSEC
-[FLFM project](https://github.com/ssec-jhu/flfm). This project uses The
+[FLFM project](https://github.com/OpenFLR/flfm). This project uses The
 [Deep Java Library](https://djl.ai/)(djl) to load the pytorch models exported from the FLFM
 project.
 
@@ -67,7 +67,7 @@ the following prerequisites installed:
   #### Locally:
   1. Clone the repository:
      ```bash
-     git clone https://github.com/ssec-jhu/flfm-ij-plugin.git
+     git clone https://github.com/OpenFLR/flfm-ij-plugin.git
      ```
   2. Change into the repository directory:
      ```bash
