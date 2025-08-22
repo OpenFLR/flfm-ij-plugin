@@ -8,8 +8,8 @@
   <artifactId>flfm</artifactId>
   <version>${app.version}</version>
   <name>FLFM</name>
-  <url>https://github.com/ssec-jhu/flfm-ij-plugin</url>
-  <description>This is an ImageJ 1.x plugin wrapper for the JHU SSEC FLFM (https://github.com/ssec-jhu/flfm) project.</description>
+  <url>https://github.com/OpenFLR/flfm-ij-plugin</url>
+  <description>This is an ImageJ 1.x plugin wrapper for the JHU SSEC FLFM (https://github.com/OpenFLR/flfm) project.</description>
 
   <!-- This needs to be 1.8 to work with ImageJ 1.x -->
   <properties>
@@ -409,7 +409,7 @@
     <repository>
       <id>github</id>
       <name>GitHub Packages</name>
-      <url>https://maven.pkg.github.com/ssec-jhu/flfm-ij-plugin</url>
+      <url>https://maven.pkg.github.com/OpenFLR/flfm-ij-plugin</url>
     </repository>
   </distributionManagement>
 

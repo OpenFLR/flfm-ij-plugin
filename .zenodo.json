@@ -24,7 +24,7 @@
     "references": [
         "https://github.com/ssec-jhu/base-template 10.5281/zenodo.14052740."
     ],
-    "description": "An ImageJ 1.x plugin wrapper for the SSEC FLFM (https://github.com/ssec-jhu/flfm) Project",
+    "description": "An ImageJ 1.x plugin wrapper for the SSEC FLFM (https://github.com/OpenFLR/flfm) Project",
     "license": "bsd-3-clause",
     "upload_type": "software",
     "access_right": "open"

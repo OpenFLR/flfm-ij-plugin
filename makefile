@@ -24,7 +24,7 @@ build/env/bin/python:
 # Install the python FLFM package to generate the model files used in the jar file
 flfm-py: build/env/bin/python
 	@echo "Installing the FLFM python package"
-	conda run -p build/env python -m pip install --force-reinstall git+https://github.com/ssec-jhu/flfm.git
+	conda run -p build/env python -m pip install --force-reinstall git+https://github.com/OpenFLR/flfm.git
 
 # Build the model files and place them in the models dir in the source treee
 flfm-ij/src/main/resources/models/model%.pt: flfm-py

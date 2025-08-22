@@ -10,7 +10,7 @@
 ![SSEC-JHU Logo](docs/_static/SSEC_logo_horiz_blue_1152x263.png)
 
 This is an ImageJ 1.x plugin wrapper for the SSEC
-[FLFM project](https://github.com/ssec-jhu/flfm). This project uses The
+[FLFM project](https://github.com/OpenFLR/flfm). This project uses The
 [Deep Java Library](https://djl.ai/)(djl) to load the pytorch models exported from the FLFM
 project.
 
@@ -67,7 +67,7 @@ the following prerequisites installed:
   #### Locally:
   1. Clone the repository:
      ```bash
-     git clone https://github.com/ssec-jhu/flfm-ij-plugin.git
+     git clone https://github.com/OpenFLR/flfm-ij-plugin.git
      ```
   2. Change into the repository directory:
      ```bash
