@@ -1,9 +1,9 @@
 # SSEC-JHU flfm_ij_plugin
 
-[![CI](https://github.com/ssec-jhu/flfm-ij-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/ssec-jhu/flfm-ij-plugin/actions/workflows/ci.yml)
+[![CI](https://github.com/OpenFLR/flfm-ij-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/OpenFLR/flfm-ij-plugin/actions/workflows/ci.yml)
 [![Documentation Status](https://readthedocs.org/projects/flfm-ij-plugin/badge/?version=latest)](https://flfm-ij-plugin.readthedocs.io/en/latest/?badge=latest)
 [![codecov](https://codecov.io/gh/ssec-jhu/flfm-ij-plugin/graph/badge.svg?token=uZuEh7oKnl)](https://codecov.io/gh/ssec-jhu/flfm-ij-plugin)
-[![Security](https://github.com/ssec-jhu/flfm-ij-plugin/actions/workflows/security.yml/badge.svg)](https://github.com/ssec-jhu/flfm-ij-plugin/actions/workflows/security.yml)
+[![Security](https://github.com/OpenFLR/flfm-ij-plugin/actions/workflows/security.yml/badge.svg)](https://github.com/OpenFLR/flfm-ij-plugin/actions/workflows/security.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.16927790.svg)](https://doi.org/10.5281/zenodo.16927790)
 
 
